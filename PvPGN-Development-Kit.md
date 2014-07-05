@@ -1,4 +1,4 @@
-*Development Kit is a Visual Studio solution to easy start developing PvPGN 2.x*
+*Development Kit is a Visual Studio solution for easy start developing PvPGN 2.x*
 
 #### How to use
 1. Extract files from archive into any directory
