@@ -14,7 +14,7 @@ User has no rights.
 
 `build` - there are mysql, zlib header files, "atlmfc" include files for VC++ Express, and project files for Visual Studio
 
-`source` - PvPGN source code should be here
+`source` - PvPGN source code must be here
 
 
 There is no incompatibility with *Magic Builder*. You can put files from the development kit to a magic builder directory, and use it together.
