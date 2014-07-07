@@ -1,4 +1,4 @@
-*Development Kit is a Visual Studio solution for easy start developing PvPGN 2.x*
+*[Development Kit](https://github.com/HarpyWar/pvpgn-magic-builder/releases/tag/pvpgn-dev-kit) is a Visual Studio solution for easy start developing PvPGN 2.x*
 
 There is no incompatibility with *Magic Builder*. You can put files from the development kit to a magic builder directory, and use it together.
 For instance, you have edited some code in a Visual Studio using `pvpgn.sln`, and then you can run *Magic Builder* to build a console version of the PvPGN, that can be deployed on your Windows server.
