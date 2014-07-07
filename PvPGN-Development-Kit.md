@@ -50,5 +50,20 @@ Then remove all rudimantary files in build except `pvpgn.sln` and `*.vcxproj`, `
 * `C:\pvpgn-magic-builder\build\src\PROJECTNAME\Release\` &rarr; `$(SolutionDir)ready`
 * `C:\pvpgn-magic-builder\build\src\PROJECTNAME\Debug\` &rarr; `$(SolutionDir)ready`
 
-*projects.filters*
+*projects.vcxproj.filters*
 * remove `<ItemGroup>` with `CMakeLists.txt`
+
+*projects.vcxproj.user* (new file for each project to set Working Directory)
+```
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LocalDebuggerWorkingDirectory>$(ProjectDir)..\..\..\ready</LocalDebuggerWorkingDirectory>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LocalDebuggerWorkingDirectory>$(ProjectDir)..\..\..\ready</LocalDebuggerWorkingDirectory>
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+  </PropertyGroup>
+</Project>
+```
