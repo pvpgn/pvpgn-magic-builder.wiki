@@ -1,5 +1,8 @@
 *Development Kit is a Visual Studio solution for easy start developing PvPGN 2.x*
 
+There is no incompatibility with *Magic Builder*. You can put files from the development kit to a magic builder directory, and use it together.
+For instance, you have edited some code in a Visual Studio using `pvpgn.sln`, and then you can run *Magic Builder* to build a console version of the PvPGN, that can be deployed on your Windows server.
+
 #### How to use
 1. Extract files from archive into any directory
 2. Put the source code to the directory `source` (download it [from here](https://github.com/HarpyWar/pvpgn/archive/master.zip))
@@ -15,11 +18,6 @@ User has no rights.
 `build` - there are mysql, zlib header files, "atlmfc" include files for VC++ Express, and project files for Visual Studio
 
 `source` - PvPGN source code must be here
-
-
-There is no incompatibility with *Magic Builder*. You can put files from the development kit to a magic builder directory, and use it together.
-
-For instance, you have edited some code in a Visual Studio using `pvpgn.sln`, and then you can run *Magic Builder* to build a console version of the PvPGN, that can be deployed on your Windows server.
 
 -------------------
 
