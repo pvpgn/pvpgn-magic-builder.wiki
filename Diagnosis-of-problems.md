@@ -9,10 +9,11 @@
   
   3) Attach logs to your message in the [Issues list](https://github.com/HarpyWar/pvpgn-magic-builder/issues):
     * cmake.log
-    * svn.log
     * visualstudio.log
     * build\CMakeCache.txt
     * build\CMakeFiles\CMakeError.log
     * build\CMakeFiles\CMakeOutput.log
+  
+  4) Add info about your OS version and processor architecture (x86/x64).
 
 _*Note: Magic Builder can't build PvPGN 1.8.5. It works with [PvPGN 2.x](https://github.com/HarpyWar/pvpgn) only.*_
