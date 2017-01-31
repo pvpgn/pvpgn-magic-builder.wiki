@@ -23,8 +23,8 @@ Then remove all rudimantary files in build except `pvpgn.sln` and `*.vcxproj`, `
 * (bnetd) `mysql\5.6.19" &rarr; `..\..\mysql`
 * (bnetd) `lua\5.1" &rarr; `..\..\lua`
 * (bnetd, d2cs, d2dbs) &rarr; PvPGN.exe, D2CS.exe, D2DBS.exe
-* `C:\pvpgn-magic-builder\build\src\PROJECTNAME\Release\` &rarr; `$(SolutionDir)ready`
-* `C:\pvpgn-magic-builder\build\src\PROJECTNAME\Debug\` &rarr; `$(SolutionDir)ready`
+* `C:\pvpgn-magic-builder\build\src\PROJECTNAME\Release\` &rarr; `$(SolutionDir)release`
+* `C:\pvpgn-magic-builder\build\src\PROJECTNAME\Debug\` &rarr; `$(SolutionDir)release`
 
 *projects.vcxproj.filters*
 * remove `<ItemGroup>` with `CMakeLists.txt`
@@ -34,11 +34,11 @@ Then remove all rudimantary files in build except `pvpgn.sln` and `*.vcxproj`, `
 <?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-    <LocalDebuggerWorkingDirectory>$(ProjectDir)..\..\..\ready</LocalDebuggerWorkingDirectory>
+    <LocalDebuggerWorkingDirectory>$(ProjectDir)..\..\..\release</LocalDebuggerWorkingDirectory>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
-    <LocalDebuggerWorkingDirectory>$(ProjectDir)..\..\..\ready</LocalDebuggerWorkingDirectory>
+    <LocalDebuggerWorkingDirectory>$(ProjectDir)..\..\..\release</LocalDebuggerWorkingDirectory>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
   </PropertyGroup>
 </Project>
