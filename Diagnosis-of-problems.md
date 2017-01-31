@@ -16,4 +16,4 @@
   
   4) Add info about your OS version and processor architecture (x86/x64).
 
-_*Note: Magic Builder can't build PvPGN 1.8.5. It works with [PvPGN 2.x](https://github.com/HarpyWar/pvpgn) only.*_
+_*Note: Magic Builder can't build PvPGN 1.8.5. It works with [PvPGN-PRO](https://github.com/HarpyWar/pvpgn) only.*_
